@@ -1,0 +1,19 @@
+{
+  "task": "Direction",
+  "selected_model": "XGBoost",
+  "primary_metric": "macro_f1",
+  "n_train": 2221,
+  "n_validation": 468,
+  "n_test": 474,
+  "classes": [
+    "Down",
+    "Neutral",
+    "Up"
+  ],
+  "test_accuracy": 0.5063291139240507,
+  "test_balanced_accuracy": 0.39999767744332965,
+  "test_mcc": 0.13544862656332157,
+  "test_precision_macro": 0.544395140390134,
+  "test_recall_macro": 0.39999767744332965,
+  "test_macro_f1": 0.3889919376956796
+}

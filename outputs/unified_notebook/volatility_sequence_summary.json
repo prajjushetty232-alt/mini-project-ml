@@ -1,0 +1,26 @@
+{
+  "task": "Volatility",
+  "selected_model": "Transformer Encoder",
+  "primary_metric": "macro_f1",
+  "n_train": 2220,
+  "n_validation": 468,
+  "n_test": 474,
+  "classes": [
+    "No",
+    "Yes"
+  ],
+  "threshold": {
+    "threshold": 0.5599999999999998,
+    "macro_f1": 0.6319672475582743
+  },
+  "test_accuracy": 0.7320675105485233,
+  "test_balanced_accuracy": 0.6343161343161343,
+  "test_mcc": 0.2646076974873097,
+  "test_precision_macro": 0.6303217106530534,
+  "test_recall_macro": 0.6343161343161343,
+  "test_macro_f1": 0.6321921951279121,
+  "test_positive_precision": 0.43103448275862066,
+  "test_positive_recall": 0.45045045045045046,
+  "test_positive_f1": 0.44052863436123346,
+  "test_average_precision_yes": 0.4329217604397413
+}

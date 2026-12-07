@@ -1,0 +1,133 @@
+{
+  "classification": [
+    {
+      "Family": "Traditional",
+      "Task": "Direction",
+      "task": "Direction",
+      "selected_model": "XGBoost",
+      "primary_metric": "macro_f1",
+      "n_train": 2221,
+      "n_validation": 468,
+      "n_test": 474,
+      "classes": [
+        "Down",
+        "Neutral",
+        "Up"
+      ],
+      "test_accuracy": 0.5063291139240507,
+      "test_balanced_accuracy": 0.39999767744332965,
+      "test_mcc": 0.13544862656332157,
+      "test_precision_macro": 0.544395140390134,
+      "test_recall_macro": 0.39999767744332965,
+      "test_macro_f1": 0.3889919376956796
+    },
+    {
+      "Family": "Traditional",
+      "Task": "Volatility",
+      "task": "Volatility",
+      "selected_model": "Random Forest",
+      "primary_metric": "macro_f1",
+      "n_train": 2220,
+      "n_validation": 468,
+      "n_test": 474,
+      "classes": [
+        "No",
+        "Yes"
+      ],
+      "test_accuracy": 0.6708860759493671,
+      "test_balanced_accuracy": 0.6131337949519767,
+      "test_mcc": 0.20359058748199763,
+      "test_precision_macro": 0.5915931604010528,
+      "test_recall_macro": 0.6131337949519767,
+      "test_macro_f1": 0.5942493415276558,
+      "test_positive_precision": 0.35668789808917195,
+      "test_positive_recall": 0.5045045045045045,
+      "test_positive_f1": 0.417910447761194,
+      "test_average_precision_yes": 0.34523336319733167
+    },
+    {
+      "Family": "Sequence Deep Learning",
+      "Task": "Direction",
+      "task": "Direction",
+      "selected_model": "Transformer Encoder",
+      "primary_metric": "macro_f1",
+      "n_train": 2221,
+      "n_validation": 468,
+      "n_test": 474,
+      "classes": [
+        "Down",
+        "Neutral",
+        "Up"
+      ],
+      "threshold": null,
+      "test_accuracy": 0.5084388185654009,
+      "test_balanced_accuracy": 0.4224382199925678,
+      "test_mcc": 0.16458742427113188,
+      "test_precision_macro": 0.4519692905899215,
+      "test_recall_macro": 0.4224382199925678,
+      "test_macro_f1": 0.41702640439482547
+    },
+    {
+      "Family": "Sequence Deep Learning",
+      "Task": "Volatility",
+      "task": "Volatility",
+      "selected_model": "Transformer Encoder",
+      "primary_metric": "macro_f1",
+      "n_train": 2220,
+      "n_validation": 468,
+      "n_test": 474,
+      "classes": [
+        "No",
+        "Yes"
+      ],
+      "threshold": {
+        "threshold": 0.5599999999999998,
+        "macro_f1": 0.6319672475582743
+      },
+      "test_accuracy": 0.7320675105485233,
+      "test_balanced_accuracy": 0.6343161343161343,
+      "test_mcc": 0.2646076974873097,
+      "test_precision_macro": 0.6303217106530534,
+      "test_recall_macro": 0.6343161343161343,
+      "test_macro_f1": 0.6321921951279121,
+      "test_positive_precision": 0.43103448275862066,
+      "test_positive_recall": 0.45045045045045046,
+      "test_positive_f1": 0.44052863436123346,
+      "test_average_precision_yes": 0.4329217604397413
+    }
+  ],
+  "statistical": [
+    {
+      "Model": "ARIMA(5,1,0)",
+      "Metric": "Stock price MAE",
+      "Value": 963.6883085528216,
+      "RMSE": 979.4253230679814
+    },
+    {
+      "Model": "GARCH",
+      "Metric": "Realized variance MAE",
+      "Value": 2.749866783663396,
+      "RMSE": 4.736796545907307
+    },
+    {
+      "Model": "EGARCH",
+      "Metric": "Realized variance MAE",
+      "Value": 2.478350962356166,
+      "RMSE": 4.719356818625506
+    },
+    {
+      "Model": "VAR",
+      "Metric": "Joint return MAE",
+      "Value": 0.008334237820921693,
+      "RMSE": 0.011882072322769548
+    }
+  ],
+  "split": {
+    "train": 2221,
+    "validation": 468,
+    "test": 474,
+    "embargo_days": 5
+  },
+  "primary_metric": "macro_f1",
+  "seed": 42
+}
